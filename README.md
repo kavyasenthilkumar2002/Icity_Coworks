@@ -1,4 +1,5 @@
 Icity Co-Works Website Testing Project
+
 📌 Project Overview
 
 This project focuses on Manual Testing and Automation Testing of the iCity Co-Works corporate website. The objective was to verify that all website functionalities work correctly, ensure a seamless user experience, and automate critical user workflows using Selenium WebDriver with Java.
